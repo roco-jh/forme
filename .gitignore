@@ -1,0 +1,14 @@
+/dist/
+/node_modules/
+/.sites-runtime/
+/.openai/
+/작업_시작_안내.txt
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.sqlite
+*.sqlite3
+*.db

@@ -1,0 +1,5 @@
+(()=>{
+const workspace=document.querySelector('.workspace');
+if(workspace){const settings=[['bodyPanelToggle','body-closed','bodyPanel'],['clothesPanelToggle','clothes-closed','clothesPanel']];function show(id,closed){const row=settings.find(x=>x[0]===id);workspace.classList.toggle(row[1],closed);document.getElementById(row[2]).hidden=closed;document.getElementById(id).setAttribute('aria-expanded',String(!closed))}for(const [id,className] of settings)document.getElementById(id).onclick=()=>{const closed=workspace.classList.contains(className);if(matchMedia('(min-width:1240px)').matches)show(id,!closed);else for(const [other] of settings)show(other,other!==id||!closed)};show('clothesPanelToggle',!matchMedia('(min-width:1240px)').matches);if(matchMedia('(max-width:800px)').matches)show('bodyPanelToggle',true)}
+document.addEventListener('click',event=>{for(const menu of document.querySelectorAll('.site-more[open]'))if(!menu.contains(event.target))menu.open=false});document.addEventListener('keydown',event=>{if(event.key==='Escape')for(const menu of document.querySelectorAll('.site-more[open]'))menu.open=false});
+})();

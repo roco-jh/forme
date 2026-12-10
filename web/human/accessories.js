@@ -1,0 +1,11 @@
+import * as THREE from './three/three.module.min.js';
+import {smoothNormals} from './vrm-export.js';
+export function handBones(bones){const ids=new Set(bones.flatMap((b,i)=>/^hand_[lr]$/.test(b.name)?[i]:[]));for(let round=0;round<bones.length;round++)for(let i=0;i<bones.length;i++)if(ids.has(bones[i].parent))ids.add(i);return ids;}
+export function gloveCoverage(base,ids){return source=>{let weight=0;for(let k=0;k<4;k++)if(ids.has(base.joints[source*4+k]))weight+=base.weights[source*4+k];return weight>.3;};}
+export function createAccessories(figure){
+ const material=new THREE.MeshStandardMaterial({roughness:.92,side:THREE.DoubleSide}),hat=new THREE.Group(),crown=new THREE.Mesh(new THREE.SphereGeometry(1,40,24,0,Math.PI*2,0,Math.PI*.56),material),brim=new THREE.Mesh(new THREE.SphereGeometry(1,40,12),material),gloves=new THREE.Mesh(new THREE.BufferGeometry(),material.clone());hat.add(crown,brim);hat.visible=false;gloves.visible=false;figure.add(hat,gloves);
+ return {update(state,head,neckZ,base,posed){hat.visible=!!state.hat;gloves.visible=!!state.gloves;
+  if(state.hat){const beanie=state.hat.kind==='beanie',size=({S:.97,M:1,L:1.04,FREE:1})[state.hat.size]||1;material.color.set(state.hat.color);hat.position.set(0,head.bottom,neckZ+.04);hat.scale.setScalar(head.height*size);crown.position.set(0,.58,0);crown.scale.set(.375,beanie?.55:.46,.37);brim.visible=!beanie;brim.position.set(0,.55,.28);brim.scale.set(.36,.035,.36);}
+  const covered=gloveCoverage(base,handBones(base.rig.bones));if(state.gloves){const positions=new Float32Array(posed),normals=smoothNormals(posed,base.body.source,base.body.indices),thickness=({S:.018,M:.025,L:.035,FREE:.025})[state.gloves.size]||.025,indices=[];for(let v=0;v<positions.length/3;v++)if(covered(v))for(let k=0;k<3;k++)positions[v*3+k]+=normals[v*3+k]*thickness;for(let i=0;i<base.body.indices.length;i+=3){const tri=Array.from(base.body.indices.slice(i,i+3),r=>base.body.source[r]);if(tri.every(covered))indices.push(...tri);}const geometry=new THREE.BufferGeometry();geometry.setAttribute('position',new THREE.BufferAttribute(positions,3));geometry.setIndex(indices);geometry.computeVertexNormals();geometry.computeBoundingSphere();gloves.geometry.dispose();gloves.geometry=geometry;gloves.material.color.set(state.gloves.color);}return state.gloves?covered:()=>false;
+ }};
+}

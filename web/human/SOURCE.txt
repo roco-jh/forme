@@ -1,0 +1,4 @@
+Source: https://github.com/ffunch/vrm-avatar-maker
+Revision: 1435345c66da752e0e7a3b6cbae2c09bb1766c98
+Code: MIT. MakeHuman assets: CC0; per-asset credits in ASSETS.txt. three.js: MIT.
+Only adult models are used. Basic top and trousers always remain visible.

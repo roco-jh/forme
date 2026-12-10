@@ -1,0 +1,397 @@
+(()=>{
+const products=[
+{"id":"edit:29cm-2761075","title":"울 리브 니트 가디건 (Black)","brand":"허앤쉬","store":"29CM","url":"https://www.29cm.co.kr/products/2761075","type":"jacket","group":"outer","subtype":"cardigan","tags":["블랙","가디건","겉옷"],"iconColor":"#343537","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명과 링크를 확인했습니다. 색상 옵션·재고는 원본에서 확인하세요. 아이콘은 종류 안내용 기본 그래픽입니다."},
+{"id":"edit:29cm-3535461","title":"코튼 와플 라운드 가디건 BLACK","brand":"니티드","store":"29CM","url":"https://www.29cm.co.kr/products/3535461","type":"jacket","group":"outer","subtype":"cardigan","tags":["블랙","가디건","겉옷"],"iconColor":"#343537","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명과 링크를 확인했습니다. 색상 옵션·재고는 원본에서 확인하세요. 아이콘은 종류 안내용 기본 그래픽입니다."},
+{"id":"edit:29cm-2303189","title":"SPELL POINT STRIPE KNIT CARDIGAN IN BLACK","brand":"마뗑킴","store":"29CM","url":"https://www.29cm.co.kr/products/2303189","type":"jacket","group":"outer","subtype":"cardigan","tags":["블랙","가디건","겉옷","스트라이프"],"iconColor":"#343537","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명과 링크를 확인했습니다. 색상 옵션·재고는 원본에서 확인하세요. 아이콘은 종류 안내용 기본 그래픽입니다."},
+{"id":"edit:zigzag-159664638","title":"[3컬러] 스트라이프 라운드넥 니트","brand":"제로스트릿","store":"지그재그","url":"https://zigzag.kr/catalog/products/159664638","type":"sweater","group":"sweater","subtype":"crewneck","tags":["니트","스트라이프"],"iconColor":"#aaa79f","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명과 링크를 확인했습니다. 색상 옵션·재고는 원본에서 확인하세요. 아이콘은 종류 안내용 기본 그래픽입니다."},
+{"id":"edit:ably-11831","title":"데일리 체크남방 셔츠","brand":"크림치즈마켓","store":"에이블리","url":"https://mobile.a-bly.com/goods/11831","type":"shirt","group":"shirt","subtype":"check","tags":["셔츠","체크","아이보리"],"iconColor":"#e9e6dc","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명과 링크를 확인했습니다. 색상 옵션·재고는 원본에서 확인하세요. 아이콘은 종류 안내용 기본 그래픽입니다."},
+{"id":"edit:ably-69154974","title":"레이어드 크롭 셔츠","brand":"맨핏","store":"에이블리","url":"https://mobile.a-bly.com/goods/69154974","type":"shirt","group":"shirt","subtype":null,"tags":["셔츠","크롭","블랙","화이트","블루"],"iconColor":"#eeeae1","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명과 링크를 확인했습니다. 색상 옵션·재고는 원본에서 확인하세요. 아이콘은 종류 안내용 기본 그래픽입니다."},
+{"id":"edit:musinsa-734900","title":"베이식 코튼 볼캡 [블랙]","brand":"무신사 스탠다드","store":"무신사","url":"https://www.musinsa.com/products/734900","type":"hat","group":"hat","subtype":"cap","tags":["블랙","모자","볼캡"],"iconColor":"#343537","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명·색상·링크를 확인했습니다. 판매 여부와 상세 디자인은 원본에서 확인하세요."},
+{"id":"edit:musinsa-5216015","title":"남성 시그니처 볼캡 블랙(MQ321MCP71)","brand":"먼싱웨어","store":"무신사","url":"https://www.musinsa.com/products/5216015","type":"hat","group":"hat","subtype":"cap","tags":["블랙","모자","볼캡"],"iconColor":"#343537","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명·색상·링크를 확인했습니다. 판매 여부와 상세 디자인은 원본에서 확인하세요."},
+{"id":"edit:musinsa-2684420","title":"NM HAIRY BEANIE - LIGHT GRAY","brand":"노매뉴얼","store":"무신사","url":"https://www.musinsa.com/products/2684420","type":"hat","group":"hat","subtype":"beanie","tags":["그레이","모자","비니"],"iconColor":"#a5a6a2","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명·색상·링크를 확인했습니다. 판매 여부와 상세 디자인은 원본에서 확인하세요."},
+{"id":"edit:musinsa-5309132","title":"CHESHIRE BEANIE / BLACK","brand":"애즈온","store":"무신사","url":"https://www.musinsa.com/products/5309132","type":"hat","group":"hat","subtype":"beanie","tags":["블랙","모자","비니"],"iconColor":"#343537","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명·색상·링크를 확인했습니다. 판매 여부와 상세 디자인은 원본에서 확인하세요."},
+{"id":"edit:musinsa-7579075","title":"코지 니트 플립탑 장갑 - 아이보리 HFWW802CGLIVO","brand":"헌터","store":"무신사","url":"https://www.musinsa.com/products/7579075","type":"gloves","group":"gloves","subtype":"gloves","tags":["아이보리","장갑"],"iconColor":"#e9e6dc","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명·색상·링크를 확인했습니다. 판매 여부와 상세 디자인은 원본에서 확인하세요."},
+{"id":"edit:musinsa-7419325","title":"부클 핑거리스 손모아 장갑 아이보리","brand":"리","store":"무신사","url":"https://www.musinsa.com/products/7419325","type":"gloves","group":"gloves","subtype":"gloves","tags":["아이보리","장갑"],"iconColor":"#e9e6dc","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명·색상·링크를 확인했습니다. 판매 여부와 상세 디자인은 원본에서 확인하세요."},
+{"id":"edit:musinsa-5721223","title":"LACE LABEL TWO-TONE GLOVES IVORY","brand":"로라로라","store":"무신사","url":"https://www.musinsa.com/products/5721223","type":"gloves","group":"gloves","subtype":"gloves","tags":["아이보리","장갑"],"iconColor":"#e9e6dc","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명·색상·링크를 확인했습니다. 판매 여부와 상세 디자인은 원본에서 확인하세요."},
+{"id":"edit:musinsa-2815305","title":"오버사이즈 가디건 [블랙]","brand":"무신사 스탠다드","store":"무신사","url":"https://www.musinsa.com/products/2815305","type":"jacket","group":"outer","subtype":"cardigan","tags":["블랙","가디건","겉옷","아우터"],"iconColor":"#343537","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명·색상·링크를 확인했습니다. 판매 여부와 상세 디자인은 원본에서 확인하세요."},
+{"id":"edit:musinsa-5215635","title":"라운드 넥 크롭 가디건 [블랙]","brand":"무신사 스탠다드","store":"무신사","url":"https://www.musinsa.com/products/5215635","type":"jacket","group":"outer","subtype":"cardigan","tags":["블랙","가디건","겉옷","아우터"],"iconColor":"#343537","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명·색상·링크를 확인했습니다. 판매 여부와 상세 디자인은 원본에서 확인하세요."},
+{"id":"edit:musinsa-2815318","title":"오버사이즈 리브드 칼라드 가디건 [블랙]","brand":"무신사 스탠다드","store":"무신사","url":"https://www.musinsa.com/products/2815318","type":"jacket","group":"outer","subtype":"cardigan","tags":["블랙","가디건","겉옷","아우터"],"iconColor":"#343537","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명·색상·링크를 확인했습니다. 판매 여부와 상세 디자인은 원본에서 확인하세요."},
+{"id":"edit:musinsa-1144989","title":"베이식 긴소매 티셔츠 [화이트]","brand":"무신사 스탠다드","store":"무신사","url":"https://www.musinsa.com/products/1144989","type":"tee","group":"tee","subtype":null,"tags":["화이트","티셔츠","상의"],"iconColor":"#eeeae1","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명·색상·링크를 확인했습니다. 판매 여부와 상세 디자인은 원본에서 확인하세요."},
+{"id":"edit:musinsa-1368825","title":"코튼 유틸리티 카고 조거 팬츠 [블랙]","brand":"무신사 스탠다드","store":"무신사","url":"https://www.musinsa.com/products/1368825","type":"pants","group":"pants","subtype":"jogger","tags":["블랙","바지","팬츠","조거"],"iconColor":"#343537","source":"editorial","checkedAt":"2026-12-03","reason":"판매처에서 상품명·색상·링크를 확인했습니다. 판매 여부와 상세 디자인은 원본에서 확인하세요."},
+{"id":"edit:musinsa-2208662","title":"와이드 데님 팬츠 [블랙]","brand":"무신사 스탠다드","store":"무신사","url":"https://www.musinsa.com/products/2208662","type":"pants","group":"pants","subtype":"denim","tags":["블랙","바지","팬츠","와이드"],"iconColor":"#343537","source":"editorial","checkedAt":"2026-12-02","reason":"상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id":"edit:musinsa-1115284","title":"와이드 치노 팬츠 [블랙]","brand":"무신사 스탠다드","store":"무신사","url":"https://www.musinsa.com/products/1115284","type":"pants","group":"pants","subtype":"chino","tags":["블랙","바지","팬츠","와이드"],"iconColor":"#343537","source":"editorial","checkedAt":"2026-12-02","reason":"상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id":"edit:musinsa-4241239","title":"빅 와이드 데님 팬츠 [다크 블루]","brand":"무신사 스탠다드","store":"무신사","url":"https://www.musinsa.com/products/4241239","type":"pants","group":"pants","subtype":"denim","tags":["블루","바지","팬츠","와이드","다크"],"iconColor":"#354f6a","source":"editorial","checkedAt":"2026-12-02","reason":"상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id":"edit:musinsa-5661639","title":"우먼즈 릴렉스드 시어 셔츠 [화이트]","brand":"무신사 스탠다드 우먼","store":"무신사","url":"https://www.musinsa.com/products/5661639","type":"shirt","group":"shirt","tags":["화이트","셔츠","여유","시어"],"iconColor":"#eeeae1","source":"editorial","checkedAt":"2026-12-02","reason":"상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id":"edit:musinsa-3323596","title":"우먼즈 슬림 핏 크롭 셔츠 [화이트]","brand":"무신사 스탠다드 우먼","store":"무신사","url":"https://www.musinsa.com/products/3323596","type":"shirt","group":"shirt","tags":["화이트","셔츠","슬림","크롭"],"iconColor":"#eeeae1","source":"editorial","checkedAt":"2026-12-02","reason":"상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id":"edit:musinsa-3323599","title":"우먼즈 슬림 핏 셔츠 [스카이 블루]","brand":"무신사 스탠다드 우먼","store":"무신사","url":"https://www.musinsa.com/products/3323599","type":"shirt","group":"shirt","tags":["블루","스카이","셔츠","슬림"],"iconColor":"#a9c8d8","source":"editorial","checkedAt":"2026-12-02","reason":"상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id":"edit:musinsa-3056564","title":"우먼즈 링클프리 셔츠 [화이트]","brand":"무신사 스탠다드 우먼","store":"무신사","url":"https://www.musinsa.com/products/3056564","type":"shirt","group":"shirt","tags":["화이트","셔츠","링클프리"],"iconColor":"#eeeae1","source":"editorial","checkedAt":"2026-12-02","reason":"상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id":"edit:musinsa-2126183","title":"우먼즈 오버사이즈 실키 셔츠 [화이트]","brand":"무신사 스탠다드 우먼","store":"무신사","url":"https://www.musinsa.com/products/2126183","type":"shirt","group":"shirt","tags":["화이트","셔츠","오버핏","실키"],"iconColor":"#eeeae1","source":"editorial","checkedAt":"2026-12-02","reason":"상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id":"edit:musinsa-3822242","title":"우먼즈 슬림 핏 셔츠 [블랙]","brand":"무신사 스탠다드 우먼","store":"무신사","url":"https://www.musinsa.com/products/3822242","type":"shirt","group":"shirt","tags":["블랙","셔츠","슬림"],"iconColor":"#343537","source":"editorial","checkedAt":"2026-12-02","reason":"상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id":"edit:musinsa-2897209","title":"클럽 C 85 - 화이트:블랙 / GZ1605","brand":"리복","store":"무신사","url":"https://www.musinsa.com/products/2897209","type":"shoes","group":"shoes","subtype":"sneakers","tags":["화이트","블랙","스니커즈","운동화","신발"],"iconColor":"#eeeae1","source":"editorial","checkedAt":"2026-12-02","reason":"상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id":"edit:musinsa-5830108","title":"울트라 LO 스니커즈 - 화이트 / RESO6EJ1WG2","brand":"리복","store":"무신사","url":"https://www.musinsa.com/products/5830108","type":"shoes","group":"shoes","subtype":"sneakers","tags":["화이트","스니커즈","운동화","신발"],"iconColor":"#eeeae1","source":"editorial","checkedAt":"2026-12-02","reason":"상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id":"edit:musinsa-4138102","title":"에어 포스 1 07 W - 화이트:블랙 / DD8959-103","brand":"나이키","store":"무신사","url":"https://www.musinsa.com/products/4138102","type":"shoes","group":"shoes","subtype":"sneakers","tags":["화이트","블랙","스니커즈","운동화","신발"],"iconColor":"#eeeae1","source":"editorial","checkedAt":"2026-12-02","reason":"상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id":"edit:musinsa-5552060","title":"(W) 후드 울 블렌드 더플 하프 코트 그레이","brand":"세터","store":"무신사","url":"https://www.musinsa.com/products/5552060","type":"coat","group":"outer","subtype":"coat","tags":["그레이","코트","겉옷"],"iconColor":"#8c8e8e","source":"editorial","checkedAt":"2026-12-02","reason":"상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id":"edit:musinsa-6820430","title":"울 블렌드 헤링본 오버사이즈 하프 발마칸 코트 [그레이]","brand":"무신사 스탠다드","store":"무신사","url":"https://www.musinsa.com/products/6820430","type":"coat","group":"outer","subtype":"coat","tags":["그레이","코트","겉옷","오버핏"],"iconColor":"#8c8e8e","source":"editorial","checkedAt":"2026-12-02","reason":"상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id":"edit:musinsa-7390683","title":"울 래글런 발마칸 코트 GREY","brand":"인사일런스","store":"무신사","url":"https://www.musinsa.com/products/7390683","type":"coat","group":"outer","subtype":"coat","tags":["그레이","코트","겉옷"],"iconColor":"#8c8e8e","source":"editorial","checkedAt":"2026-12-02","reason":"상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id": "edit:musinsa-4682243", "title": "워셔블 수피마 코튼 크루 넥 니트 [아이보리]", "brand": "무신사 스탠다드", "store": "무신사", "url": "https://www.musinsa.com/products/4682243", "type": "sweater", "group": "sweater", "tags": ["아이보리", "니트"], "iconColor": "#e9e6dc", "source": "editorial", "checkedAt": "2026-12-02", "reason": "상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id": "edit:musinsa-4951719", "title": "칼라넥 긴소매 셔츠 스카이 블루", "brand": "에잇세컨즈", "store": "무신사", "url": "https://www.musinsa.com/products/4951719", "type": "shirt", "group": "shirt", "tags": ["스카이", "블루", "셔츠"], "iconColor": "#a9c8d8", "source": "editorial", "checkedAt": "2026-12-02", "reason": "상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id": "edit:musinsa-2731553", "title": "우먼즈 슬림 크롭 모크 넥 니트 [핑크]", "brand": "무신사 스탠다드 우먼", "store": "무신사", "url": "https://www.musinsa.com/products/2731553", "type": "sweater", "group": "sweater", "tags": ["핑크", "니트"], "iconColor": "#e4b6bd", "source": "editorial", "checkedAt": "2026-12-02", "reason": "상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id": "edit:musinsa-1216298", "title": "테이퍼드 히든 밴딩 10부 슬랙스 [미디엄 그레이]", "brand": "무신사 스탠다드", "store": "무신사", "url": "https://www.musinsa.com/products/1216298", "type": "pants", "group": "pants", "tags": ["그레이", "바지", "슬랙스"], "iconColor": "#a5a6a2", "source": "editorial", "checkedAt": "2026-12-02", "reason": "상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id": "edit:musinsa-3435631", "title": "코튼 리브드 크루 넥 니트 [네이비]", "brand": "무신사 스탠다드", "store": "무신사", "url": "https://www.musinsa.com/products/3435631", "type": "sweater", "group": "sweater", "tags": ["네이비", "니트"], "iconColor": "#344254", "source": "editorial", "checkedAt": "2026-12-02", "reason": "상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id": "edit:musinsa-5195026", "title": "우먼즈 에센셜 브이 넥 니트 [버건디]", "brand": "무신사 스탠다드 우먼", "store": "무신사", "url": "https://www.musinsa.com/products/5195026", "type": "sweater", "group": "sweater", "tags": ["버건디", "니트"], "iconColor": "#80525a", "source": "editorial", "checkedAt": "2026-12-02", "reason": "상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+{"id": "edit:musinsa-1178375", "title": "릴렉스 핏 코듀로이 셔츠 [더스티 핑크]", "brand": "무신사 스탠다드", "store": "무신사", "url": "https://www.musinsa.com/products/1178375", "type": "shirt", "group": "shirt", "subtype": "corduroy", "tags": ["더스티", "핑크", "셔츠", "여유"], "iconColor": "#d4afb4", "source": "editorial", "checkedAt": "2026-12-01", "reason": "무신사에서 상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},{"id": "edit:musinsa-4041686", "title": "오버핏 피그먼트 다잉 하프 셔츠 더스티 핑크", "brand": "코프위", "store": "무신사", "url": "https://www.musinsa.com/products/4041686", "type": "shirt", "group": "shirt", "subtype": "short-sleeve", "tags": ["더스티", "핑크", "셔츠", "오버핏"], "iconColor": "#d4afb4", "source": "editorial", "checkedAt": "2026-12-01", "reason": "무신사에서 상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},{"id": "edit:musinsa-910050", "title": "릴렉스 핏 옥스포드 셔츠 [핑크]", "brand": "무신사 스탠다드", "store": "무신사", "url": "https://www.musinsa.com/products/910050", "type": "shirt", "group": "shirt", "subtype": "oxford", "tags": ["핑크", "셔츠", "여유"], "iconColor": "#e4b6bd", "source": "editorial", "checkedAt": "2026-12-01", "reason": "무신사에서 상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},{"id": "edit:musinsa-4696002", "title": "우먼즈 멀티 스트라이프 오버사이즈 옥스포드 셔츠 [핑크]", "brand": "무신사 스탠다드 우먼", "store": "무신사", "url": "https://www.musinsa.com/products/4696002", "type": "shirt", "group": "shirt", "subtype": "oxford", "tags": ["핑크", "셔츠", "오버핏"], "iconColor": "#e4b6bd", "source": "editorial", "checkedAt": "2026-12-01", "reason": "무신사에서 상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},{"id": "edit:musinsa-4377341", "title": "옥스포드 오버핏 셔츠 라이트 핑크", "brand": "에잇세컨즈", "store": "무신사", "url": "https://www.musinsa.com/products/4377341", "type": "shirt", "group": "shirt", "subtype": "oxford", "tags": ["핑크", "셔츠", "오버핏"], "iconColor": "#edc5ca", "source": "editorial", "checkedAt": "2026-12-01", "reason": "무신사에서 상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},{"id": "edit:musinsa-6282096", "title": "옥스포드 오버핏 반소매 셔츠 옐로우", "brand": "에잇세컨즈", "store": "무신사", "url": "https://www.musinsa.com/products/6282096", "type": "shirt", "group": "shirt", "subtype": "short-sleeve", "tags": ["옐로우", "셔츠", "오버핏"], "iconColor": "#e7d59c", "source": "editorial", "checkedAt": "2026-12-01", "reason": "무신사에서 상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},{"id": "edit:musinsa-1115289", "title": "와이드 치노 팬츠 [라이트 브라운]", "brand": "무신사 스탠다드", "store": "무신사", "url": "https://www.musinsa.com/products/1115289", "type": "pants", "group": "pants", "subtype": "chino", "tags": ["브라운", "바지", "팬츠", "와이드"], "iconColor": "#a68a70", "source": "editorial", "checkedAt": "2026-12-01", "reason": "무신사에서 상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},{"id": "edit:musinsa-1176331", "title": "와이드 코듀로이 팬츠 [브라운]", "brand": "무신사 스탠다드", "store": "무신사", "url": "https://www.musinsa.com/products/1176331", "type": "pants", "group": "pants", "subtype": "corduroy", "tags": ["브라운", "바지", "팬츠", "와이드"], "iconColor": "#796455", "source": "editorial", "checkedAt": "2026-12-01", "reason": "무신사에서 상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},{"id": "edit:musinsa-1666443", "title": "와이드 데님 팬츠 [크림]", "brand": "무신사 스탠다드", "store": "무신사", "url": "https://www.musinsa.com/products/1666443", "type": "pants", "group": "pants", "subtype": "denim", "tags": ["크림", "바지", "팬츠", "와이드"], "iconColor": "#e5d9bd", "source": "editorial", "checkedAt": "2026-12-01", "reason": "무신사에서 상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},{"id": "edit:musinsa-2069529", "title": "원 턱 레귤러 핏 치노 팬츠 [네이비]", "brand": "무신사 스탠다드", "store": "무신사", "url": "https://www.musinsa.com/products/2069529", "type": "pants", "group": "pants", "subtype": "chino", "tags": ["네이비", "바지", "팬츠", "일자"], "iconColor": "#344254", "source": "editorial", "checkedAt": "2026-12-01", "reason": "무신사에서 상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},{"id": "edit:musinsa-743460", "title": "테이퍼드 치노 팬츠 [베이지]", "brand": "무신사 스탠다드", "store": "무신사", "url": "https://www.musinsa.com/products/743460", "type": "pants", "group": "pants", "subtype": "chino", "tags": ["베이지", "바지", "팬츠"], "iconColor": "#c4b597", "source": "editorial", "checkedAt": "2026-12-01", "reason": "무신사에서 상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},{"id": "edit:musinsa-1059875", "title": "네이비 체크 린넨 셔츠 [네이비]", "brand": "무신사 스탠다드", "store": "무신사", "url": "https://www.musinsa.com/products/1059875", "type": "shirt", "group": "shirt", "subtype": "check", "tags": ["네이비", "셔츠", "체크"], "iconColor": "#344254", "source": "editorial", "checkedAt": "2026-12-01", "reason": "무신사에서 상품명·색상·상품 링크를 확인한 항목입니다. 판매 상태와 상세 정보는 원본에서 확인하세요."},
+
+  {
+    "id": "edit:shirt-white",
+    "title": "베이식 옥스포드 셔츠 [화이트]",
+    "brand": "무신사 스탠다드",
+    "store": "무신사",
+    "url": "https://www.musinsa.com/products/3646993",
+    "type": "shirt",
+    "tags": [
+      "화이트",
+      "흰색",
+      "셔츠",
+      "출근",
+      "단정",
+      "미니멀"
+    ],
+    "reason": "흰 셔츠를 중심으로 단정한 조합을 찾을 때 살펴볼 아이템입니다.",
+    "source": "editorial",
+    "checkedAt": "2026-11-30",
+    "rating": 4.9,
+    "reviewCount": 63,
+    "subtype": "oxford",
+    "iconColor": "#eeeae1",
+    "group": "shirt",
+    "ratingCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "edit:shirt-blue",
+    "title": "릴렉스 핏 옥스포드 셔츠 [블루]",
+    "brand": "무신사 스탠다드",
+    "store": "무신사",
+    "url": "https://www.musinsa.com/products/3765088",
+    "type": "shirt",
+    "tags": [
+      "블루",
+      "파란",
+      "셔츠",
+      "여유",
+      "캐주얼",
+      "데일리"
+    ],
+    "reason": "블루 셔츠와 여유 있는 핏을 함께 찾을 때 참고할 상품입니다.",
+    "source": "editorial",
+    "checkedAt": "2026-11-30",
+    "rating": 4.8,
+    "reviewCount": 8127,
+    "subtype": "oxford",
+    "iconColor": "#7e9bb5",
+    "group": "shirt",
+    "ratingCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "edit:shirt-black",
+    "title": "베이식 옥스포드 셔츠 [블랙]",
+    "brand": "무신사 스탠다드",
+    "store": "무신사",
+    "url": "https://www.musinsa.com/products/813191",
+    "type": "shirt",
+    "tags": [
+      "블랙",
+      "검정",
+      "셔츠",
+      "미니멀",
+      "출근"
+    ],
+    "reason": "검정 셔츠로 색을 절제한 조합을 만들고 싶을 때 참고해 보세요.",
+    "source": "editorial",
+    "checkedAt": "2026-11-30",
+    "rating": 4.7,
+    "reviewCount": 2243,
+    "subtype": "oxford",
+    "iconColor": "#343638",
+    "group": "shirt",
+    "ratingCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "edit:shirt-grey",
+    "title": "베이식 옥스포드 셔츠 [그레이]",
+    "brand": "무신사 스탠다드",
+    "store": "무신사",
+    "url": "https://www.musinsa.com/products/3765057",
+    "type": "shirt",
+    "tags": [
+      "그레이",
+      "회색",
+      "셔츠",
+      "미니멀",
+      "출근"
+    ],
+    "reason": "무채색 위주의 옷장에 회색 셔츠를 더하고 싶을 때 살펴보세요.",
+    "source": "editorial",
+    "checkedAt": "2026-11-30",
+    "rating": 4.8,
+    "reviewCount": 2836,
+    "subtype": "oxford",
+    "iconColor": "#8c8e8e",
+    "group": "shirt",
+    "ratingCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "edit:pants-black",
+    "title": "세미 와이드 히든 밴딩 슬랙스 [블랙]",
+    "brand": "무신사 스탠다드",
+    "store": "무신사",
+    "url": "https://www.musinsa.com/products/3676077",
+    "type": "pants",
+    "tags": [
+      "블랙",
+      "검정",
+      "와이드",
+      "여유",
+      "바지",
+      "팬츠",
+      "출근",
+      "미니멀"
+    ],
+    "reason": "검정 슬랙스의 세미 와이드 실루엣을 비교해 보고 싶을 때 참고할 상품입니다.",
+    "source": "editorial",
+    "checkedAt": "2026-11-30",
+    "rating": 4.8,
+    "reviewCount": 115663,
+    "subtype": "slacks",
+    "iconColor": "#353739",
+    "group": "pants",
+    "ratingCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "edit:merino",
+    "title": "메리노크루넥스웨터",
+    "brand": "유니클로",
+    "store": "유니클로",
+    "url": "https://www.uniqlo.com/kr/ko/products/E450535-000/00",
+    "type": "sweater",
+    "tags": [
+      "니트",
+      "스웨터",
+      "미니멀",
+      "출근",
+      "그레이",
+      "블랙",
+      "블루",
+      "네이비",
+      "올리브"
+    ],
+    "reason": "크루넥 니트를 단독으로 입거나 셔츠와 겹쳐 입는 조합을 살펴보세요. 색상은 원본에서 선택하세요.",
+    "source": "editorial",
+    "checkedAt": "2026-11-30",
+    "rating": null,
+    "reviewCount": null,
+    "subtype": "crewneck",
+    "iconColor": "#b0aca3",
+    "group": "sweater",
+    "ratingCheckedAt": null
+  },
+  {
+    "id": "edit:shirt-check",
+    "title": "오버사이즈 플레이드 체크 셔츠 [화이트]",
+    "brand": "무신사 스탠다드",
+    "store": "무신사",
+    "url": "https://www.musinsa.com/products/2312243",
+    "type": "shirt",
+    "group": "shirt",
+    "subtype": "check",
+    "tags": [
+      "화이트",
+      "체크",
+      "셔츠",
+      "오버핏",
+      "캐주얼",
+      "여유"
+    ],
+    "reason": "체크 패턴과 여유 있는 셔츠 실루엣을 비교할 때 참고하세요.",
+    "rating": 4.8,
+    "reviewCount": 470,
+    "iconColor": "#ddd8ca",
+    "source": "editorial",
+    "checkedAt": "2026-11-30",
+    "ratingCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "edit:shirt-dress",
+    "title": "베이식 드레스 셔츠 [화이트]",
+    "brand": "무신사 스탠다드",
+    "store": "무신사",
+    "url": "https://www.musinsa.com/products/983339",
+    "type": "shirt",
+    "group": "shirt",
+    "subtype": "dress-shirt",
+    "tags": [
+      "화이트",
+      "셔츠",
+      "출근",
+      "단정",
+      "미니멀"
+    ],
+    "reason": "단정한 드레스 셔츠를 찾을 때 원본 사이즈표와 함께 살펴보세요.",
+    "rating": 4.8,
+    "reviewCount": 19303,
+    "iconColor": "#ece9e1",
+    "source": "editorial",
+    "checkedAt": "2026-11-30",
+    "ratingCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "edit:pants-denim",
+    "title": "와이드 데님 팬츠 [라이트 인디고]",
+    "brand": "무신사 스탠다드",
+    "store": "무신사",
+    "url": "https://www.musinsa.com/products/3765644",
+    "type": "pants",
+    "group": "pants",
+    "subtype": "denim",
+    "tags": [
+      "블루",
+      "파란",
+      "와이드",
+      "데님",
+      "청바지",
+      "팬츠",
+      "캐주얼",
+      "여유"
+    ],
+    "reason": "밝은 데님과 와이드 실루엣을 조합하고 싶을 때 참고하세요.",
+    "rating": 4.9,
+    "reviewCount": 18287,
+    "iconColor": "#819cb1",
+    "source": "editorial",
+    "checkedAt": "2026-11-30",
+    "ratingCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "edit:shoes-sneakers",
+    "title": "가젤 인도어 - 화이트:네이비 / IG1643",
+    "brand": "아디다스",
+    "store": "무신사",
+    "url": "https://www.musinsa.com/products/3999775",
+    "type": "shoes",
+    "group": "shoes",
+    "subtype": "sneakers",
+    "tags": [
+      "화이트",
+      "네이비",
+      "스니커즈",
+      "운동화",
+      "신발",
+      "데일리",
+      "캐주얼"
+    ],
+    "reason": "화이트와 네이비 배색 스니커즈를 데일리 조합에 더해보세요.",
+    "rating": 4.9,
+    "reviewCount": 92,
+    "iconColor": "#e8e5dc",
+    "source": "editorial",
+    "checkedAt": "2026-11-30",
+    "ratingCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "edit:shoes-loafers",
+    "title": "세미 드레스 페니 로퍼 [블랙]",
+    "brand": "무신사 스탠다드",
+    "store": "무신사",
+    "url": "https://www.musinsa.com/products/2355318",
+    "type": "shoes",
+    "group": "shoes",
+    "subtype": "loafers",
+    "tags": [
+      "블랙",
+      "검정",
+      "로퍼",
+      "구두",
+      "신발",
+      "출근",
+      "단정"
+    ],
+    "reason": "검정 로퍼로 셔츠와 슬랙스 조합을 마무리할 때 참고하세요.",
+    "rating": 4.8,
+    "reviewCount": 1629,
+    "iconColor": "#343334",
+    "source": "editorial",
+    "checkedAt": "2026-11-30",
+    "ratingCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "edit:outer-puffer",
+    "title": "유틸리티 후드 숏 패딩-그레이",
+    "brand": "필루미네이트",
+    "store": "무신사",
+    "url": "https://www.musinsa.com/products/2772721",
+    "type": "jacket",
+    "group": "outer",
+    "subtype": "puffer",
+    "tags": [
+      "그레이",
+      "회색",
+      "패딩",
+      "아우터",
+      "겉옷",
+      "캐주얼"
+    ],
+    "reason": "짧은 기장의 그레이 패딩을 겉옷으로 비교해 보세요.",
+    "rating": 4.8,
+    "reviewCount": 92,
+    "iconColor": "#8b8c89",
+    "source": "editorial",
+    "checkedAt": "2026-11-30",
+    "ratingCheckedAt": "2026-11-30"
+  },
+  {
+    "id": "edit:outer-coat",
+    "title": "데일리 싱글 코트 [미디엄 그레이]",
+    "brand": "무신사 스탠다드",
+    "store": "무신사",
+    "url": "https://www.musinsa.com/products/4209306",
+    "type": "coat",
+    "group": "outer",
+    "subtype": "coat",
+    "tags": [
+      "그레이",
+      "회색",
+      "코트",
+      "아우터",
+      "겉옷",
+      "출근",
+      "미니멀"
+    ],
+    "reason": "그레이 싱글 코트로 단정한 겉옷 조합을 살펴보세요.",
+    "rating": 4.9,
+    "reviewCount": 162,
+    "iconColor": "#878782",
+    "source": "editorial",
+    "checkedAt": "2026-11-30",
+    "ratingCheckedAt": "2026-11-30"
+  }
+];
+function safeUrl(value){try{if(typeof value!=='string'||value.length>2048)return null;const u=new URL(value);if(u.protocol!=='https:'||u.username||u.password||u.port||u.hostname==='localhost'||u.hostname.endsWith('.local')||/^(127\.|10\.|192\.168\.|169\.254\.|172\.(1[6-9]|2\d|3[01])\.|0\.)/.test(u.hostname)||u.hostname.includes(':')||!u.hostname.includes('.'))return null;return u.href}catch{return null}}
+function cleanBookmark(p){if(!p||typeof p!=='object')return null;const url=safeUrl(p.url),title=typeof p.title==='string'?p.title.trim().slice(0,160):'',note=typeof p.note==='string'?p.note.slice(0,300):'';return url&&title?{url,title,note}:null}
+function resolveBookmark(bookmark,partners=[]){const url=safeUrl(bookmark?.url);if(!url)return null;return [...partners,...products].find(p=>safeUrl(p.url)===url)||cleanBookmark(bookmark);}
+
+const groups={shirt:'셔츠',pants:'바지',shoes:'신발',outer:'겉옷',sweater:'니트',tee:'티셔츠',hat:'모자',gloves:'장갑'};
+const subtypes={shirt:[['oxford','옥스포드'],['dress-shirt','드레스 셔츠'],['check','체크 셔츠']],pants:[['slacks','슬랙스'],['denim','데님·청바지'],['chino','치노'],['corduroy','코듀로이'],['jogger','조거']],shoes:[['sneakers','스니커즈'],['loafers','로퍼']],outer:[['puffer','패딩'],['cardigan','가디건'],['coat','코트'],['jacket','재킷']],sweater:[['crewneck','크루넥 니트']],hat:[['cap','볼캡'],['beanie','비니']],gloves:[]};
+const typeGroup=t=>({shirt:'shirt',pants:'pants',shoes:'shoes',coat:'outer',jacket:'outer',sweater:'sweater',tee:'tee',hat:'hat',gloves:'gloves'})[t];
+const hints=[['cap','hat','hat',/볼캡/],['beanie','hat','hat',/비니/],['cardigan','outer','jacket',/가디건|카디건/],['chino','pants','pants',/치노/],['corduroy','pants','pants',/코듀로이/],['jogger','pants','pants',/조거/],['oxford','shirt','shirt',/옥스포드|옥스퍼드/],['dress-shirt','shirt','shirt',/드레스\s*셔츠/],['check','shirt','shirt',/체크/],['slacks','pants','pants',/슬랙스/],['denim','pants','pants',/데님|청바지/],['sneakers','shoes','shoes',/스니커즈|운동화/],['loafers','shoes','shoes',/로퍼/],['puffer','outer','jacket',/패딩/],['coat','outer','coat',/코트/]];
+function update(previous,text){let next=StyleChat.update(previous,text);if(/처음부터|초기화|새 대화|전체 옷|모든 옷/.test(text))return {};const positive=String(text).split(/말고|대신|아니라/).at(-1);if(next.type!==previous.type){next.group=typeGroup(next.type);delete next.subtype}let found=null;for(const h of hints){const m=positive.match(h[3]);if(m&&(!found||m.index>=found.index))found={h,index:m.index}}if(found){const [subtype,group,type]=found.h;next={...next,subtype,group,type}}else if(/셔츠|바지|팬츠|신발|겉옷|아우터|니트|모자|장갑/.test(positive)){delete next.subtype;if(/겉옷|아우터/.test(positive)){next.group='outer';delete next.type}else if(next.type)next.group=typeGroup(next.type)}if(/종류 해제|종류.*(상관없|무관)/.test(text)){delete next.group;delete next.subtype;delete next.type}return next}
+function terms(state){const base=StyleChat.terms(state);const name=Object.values(subtypes).flat().find(x=>x[0]===state.subtype)?.[1];if(name){const old=StyleChat.terms({type:state.type})[0];if(old&&base.includes(old))base[base.indexOf(old)]=name;else base.unshift(name)}else if(state.group==='outer'&&!state.type)base.unshift('겉옷');return base}
+function sort(list,order='reviews'){if(order==='relevance')return [...list].sort((a,b)=>(b.relevanceScore||0)-(a.relevanceScore||0)||(b.chatScore||0)-(a.chatScore||0));const known=p=>Number.isFinite(p.rating)&&Number.isFinite(p.reviewCount);return [...list].sort((a,b)=>{if(known(a)!==known(b))return known(a)?-1:1;const primary=order==='rating'?(b.rating||0)-(a.rating||0):(b.reviewCount||0)-(a.reviewCount||0);return primary||(order==='rating'?(b.reviewCount||0)-(a.reviewCount||0):(b.rating||0)-(a.rating||0))||(b.chatScore||0)-(a.chatScore||0)||a.id.localeCompare(b.id)})}
+function match(state,source='all',partners=[],order='reviews'){const candidates=[...products,...partners].filter(p=>source==='all'||(source==='partner'?p.source==='partner':p.source==='editorial')).filter(p=>!state.group||(p.group||typeGroup(p.type||p.kind)||(p.category==='bottom'?'pants':null))===state.group).filter(p=>!state.subtype||p.subtype===state.subtype);return sort(StyleChat.recommend(candidates,state),order)}
+function searchText(text){return String(text).slice(0,240).replace(/(?:추천|검색|찾아)\s*(?:해\s*줘|해주세요|해\s*주세요|줘|주세요)?/g,' ').replace(/(?:알려\s*줘|보여\s*줘|부탁해|부탁합니다)/g,' ').replace(/[?!？！]/g,' ').replace(/\s+/g,' ').trim()}
+function links(state){const query=state.searchQuery||terms(state).join(' ')||'의류',q=encodeURIComponent(query);return {query,items:[{name:'무신사에서 검색',url:'https://www.musinsa.com/search/goods?keyword='+q},{name:'네이버 쇼핑에서 검색',url:'https://search.shopping.naver.com/search/all?query='+q},{name:'에이블리에서 검색',url:'https://mobile.a-bly.com/search/search-result?query='+q+'&search_type=DIRECT'},{name:'지그재그에서 검색',url:'https://zigzag.kr/search',manual:true},{name:'29CM에서 검색',url:'https://www.29cm.co.kr/',manual:true}].map(item=>({...item,query}))}}
+
+function relevance(p,state){const hay=[p.title,p.brand,...(p.tags||[])].join(' '),title=p.title.toLowerCase().replace(/\s+/g,''),parsed=StyleChat.update({},hay);let score=0;for(const [key,weight] of [['type',8],['color',12],['mood',16],['fit',24]])if(state[key]&&(parsed[key]===state[key]||hay.includes(state[key])))score+=weight;const query=searchText(state.searchQuery||'').split(/말고|대신|아니라/).at(-1);for(const term of query.toLowerCase().split(/\s+/).filter(t=>t.length>1))if(title.includes(term))score+=6;if(query&&title.includes(query.toLowerCase().replace(/\s+/g,'')))score+=30;return score;}
+function searchScope(text){const q=String(text).split(/말고|대신|아니라/).at(-1),found=[];for(const [group,pattern] of [['shirt',/(?<!티)셔츠/],['sweater',/니트|스웨터|맨투맨/],['tee',/티셔츠|반팔/],['pants',/바지|팬츠|하의|슬랙스|데님|청바지/],['shoes',/신발|운동화|스니커즈|로퍼|구두/],['outer',/겉옷|아우터|코트|패딩|재킷|자켓|가디건|카디건/],['hat',/모자|비니|볼캡/],['gloves',/장갑|글러브/]])if(pattern.test(q))found.push(group);if(/상의/.test(q))found.push('shirt','sweater','tee');const groups=[...new Set(found)];return groups.length>1?groups:!groups.length&&/옷|코디|패션|룩/.test(q)?['shirt','sweater','tee','pants','shoes','outer','hat','gloves']:null;}
+function diversify(list,subtypes=false){const buckets=new Map();for(const p of list){const score=p.relevanceScore||0;if(!buckets.has(score))buckets.set(score,new Map());const groups=buckets.get(score),kind=subtypes?(p.subtype||p.type):['shirt','sweater','tee'].includes(p.group||p.type)?'top':p.group||typeGroup(p.type)||'other';if(!groups.has(kind))groups.set(kind,[]);groups.get(kind).push(p);}const out=[];for(const groups of buckets.values()){let more=true;while(more){more=false;for(const items of groups.values())if(items.length){out.push(items.shift());more=true;}}}return out;}
+function matchSearch(state,source='all',partners=[],order='relevance'){if(state.searchQuery)state={...update({},state.searchQuery),...state};const positive=String(state.searchQuery||'').split(/말고|대신|아니라/).at(-1),subtypeHints=hints.filter(h=>h[3].test(positive)),union=subtypeHints.length>1&&new Set(subtypeHints.map(h=>h[1])).size===1?subtypeHints.map(h=>h[0]):null;const scope=searchScope(state.searchQuery||'');if(union){state={...state};delete state.subtype;}if(scope){state={...state};delete state.type;delete state.group;delete state.subtype;}let list=match(state,source,partners,order);if(scope)list=list.filter(p=>scope.includes(p.group||typeGroup(p.type||p.kind)));if(union)list=list.filter(p=>union.includes(p.subtype));if(state.searchQuery){const broadText=union?subtypeHints.reduce((text,h)=>text.replace(new RegExp(h[3].source,'g'),' '),state.searchQuery):state.searchQuery;const query=searchText(broadText).replace(/(셔츠|신발|운동화|바지|팬츠|니트|코트|겉옷|모자|장갑)(?:이랑|와|과|랑|도|를|을|는|은)/g,'$1 ').replace(/상의(?:랑|와|도|를|는)?|하의(?:랑|와|도|를|는)?|옷들?|코디|패션|룩|관련|다양한|여러|종류(?:의)?|분야(?:의)?|전부|모두|함께|골고루|깔끔한|깔끔하게|편안한|편안하게|심플한|예쁜|멋진|스타일|느낌|디자인/g,' ').replace(/(?:^|\s)(?:하고|그리고|및|랑|와|과|도)(?=\s|$)/g,' '),residual=StyleChat.residual(query);if(residual.length)list=list.filter(p=>{const hay=[p.title,p.brand,...(p.tags||[])].join(' ').toLowerCase().replace(/\s+/g,'');return residual.every(term=>hay.includes(term));});list=list.filter(p=>StyleChat.matchesColors(p,state.searchQuery));}if(state.budget)list=list.filter(p=>Number.isFinite(p.price)&&p.price<=state.budget);list=sort(list.map(p=>({...p,relevanceScore:relevance(p,state)})),order);return order==='relevance'&&!state.subtype&&(scope||state.group)?diversify(list,!!state.group||scope?.every(g=>['shirt','sweater','tee'].includes(g))):list;}
+globalThis.DiscoveryCatalog={products,safeUrl,cleanBookmark,resolveBookmark,match,matchSearch,searchScope,sort,update,terms,links,searchText,groups,subtypes};
+})();

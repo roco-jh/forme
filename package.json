@@ -1,0 +1,15 @@
+{
+  "name": "fitroom-fashion-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build-worker.mjs",
+    "dev": "node preview-server.mjs",
+    "test": "node --test tests/cloth.test.mjs tests/offline.test.mjs tests/partner.test.mjs tests/chat.test.mjs tests/fitting-import.test.mjs tests/color-stylist.test.mjs tests/today-products.test.mjs tests/browse-search.test.mjs tests/photo-board.test.mjs tests/human-studio.test.mjs tests/studio-shape.test.mjs tests/cloth-surface.test.mjs tests/discovery-search.test.mjs tests/alter-preview.test.mjs tests/bookmark-source.test.mjs tests/account-photo.test.mjs tests/chat-shopping.test.mjs tests/login-entry.test.mjs tests/membership.test.mjs tests/product-link.test.mjs tests/style-guide.test.mjs",
+    "db:generate": "drizzle-kit generate"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.31.11",
+    "drizzle-orm": "^0.45.4"
+  }
+}
