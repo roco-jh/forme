@@ -28,6 +28,7 @@ async function membership(request,env){
 async function handle(request,env={}){
  const u=new URL(request.url);
  if(u.pathname==='/api/membership')return membership(request,env);
+ if(u.pathname==='/api/style-recommendation')return json({error:'AI 스타일 추천은 연결된 데스크탑 미리보기에서 이용할 수 있어요.'},503);
  if(u.pathname==='/api/account'){if(!['GET','HEAD'].includes(request.method))return json({error:'지원하지 않는 요청입니다.'},405);const id=request.headers.get('oai-authenticated-user-id'),email=request.headers.get('oai-authenticated-user-email');let name='';if(request.headers.get('oai-authenticated-user-full-name-encoding')==='percent-encoded-utf-8')try{name=decodeURIComponent(request.headers.get('oai-authenticated-user-full-name')||'');}catch{}return json({user:id&&email?{name:name||email,email}:null});}
  if(u.pathname.startsWith('/api/'))return json({error:'외부 상품 수집과 유료 AI API를 사용하지 않는 버전입니다. 자체 샘플 검색을 이용해 주세요.'},410);
  if(!['GET','HEAD'].includes(request.method))return json({error:'지원하지 않는 요청입니다.'},405);
